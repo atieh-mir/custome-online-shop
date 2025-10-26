@@ -1,4 +1,5 @@
 export default defineNuxtConfig({
+  css:['./app/assets/styles/main.css'],
   app: {
     head: {
       title: 'Customme Shop',
@@ -10,5 +11,7 @@ export default defineNuxtConfig({
     '@pinia/nuxt',
     'pinia-plugin-persistedstate',
     '@nuxtjs/tailwindcss',
+    '@nuxtjs/storybook',
+    'nuxt-mdi',
   ],
 });
