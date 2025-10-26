@@ -12,6 +12,17 @@ export default defineNuxtConfig({
     'pinia-plugin-persistedstate',
     '@nuxtjs/tailwindcss',
     '@nuxtjs/storybook',
-    'nuxt-mdi',
   ],
+
+
+   components: [
+    {
+      path: '~/components/',
+      pathPrefix: false,
+    },
+    {
+      path: '~/components/**',
+      pathPrefix: false,
+    }
+  ]
 });
